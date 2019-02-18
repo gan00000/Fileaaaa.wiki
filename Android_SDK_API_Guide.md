@@ -404,9 +404,3 @@ allprojects {
 </h5>
 4. <h5 id="103.1">上架Google play商店的apk包不能大于100M,超过100M,需要把相关资源做成扩展文件obb,相关文档https://developer.android.com/google/play/expansion-files</h5>
 5. <h5 id="103.1">apk包不要包含有其他渠道的代码资源，不要包含有talkdata sdk相关代码</h5>
-
-
-
-
-
-
